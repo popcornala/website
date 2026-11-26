@@ -1,0 +1,5 @@
+# Travail interne (teasers, dessins, notes) : jamais publié
+atelier-acps2/
+
+# Clé API Brevo : secrète, ne jamais publier
+.brevo.key
