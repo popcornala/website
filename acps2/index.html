@@ -356,10 +356,6 @@
             background: var(--color-yellow-popcorn);
         }
 
-        .see-teaser {
-            margin: 22px 0 0;
-        }
-
         /* Les deux ombres mystère */
         .shadow-row {
             display: flex;
@@ -495,8 +491,8 @@
 
         /* Vidéo */
         .video-card {
-            max-width: 900px;
-            margin: 0 auto;
+            max-width: 560px;
+            margin: 28px auto 0;
             padding: 10px;
             background: var(--color-text-default);
         }
@@ -508,12 +504,6 @@
             aspect-ratio: 16 / 9;
             border-radius: 14px;
             background: var(--color-shadow);
-        }
-
-        .sound {
-            margin: 14px 0 0;
-            text-align: center;
-            font-family: 'Fredoka', sans-serif;
         }
 
         /* Être prévenu : le carton d'inscription, dans le hero */
@@ -754,6 +744,7 @@
         /* Réseaux */
         .follow {
             display: grid;
+            margin-top: 22px;
             grid-template-columns: 1fr;
             gap: 22px;
         }
@@ -908,9 +899,14 @@
                     </p>
                 </div>
 
-                <p class="see-teaser">
-                    <a class="btn" href="#teaser"><i class="fas fa-play" aria-hidden="true"></i> Voir le teaser</a>
-                </p>
+                <div class="card video-card" id="teaser">
+                    <video controls playsinline preload="metadata" poster="media/notez-la-date-affiche.jpg"
+                           aria-label="Le teaser de l'ACPS 2">
+                        <source src="media/notez-la-date.mp4" type="video/mp4">
+                        Votre navigateur ne lit pas cette vidéo :
+                        <a href="media/notez-la-date.mp4">téléchargez-la ici</a>.
+                    </video>
+                </div>
             </div>
 
             <div class="shadow-row">
@@ -923,26 +919,6 @@
             </div>
         </div>
     </header>
-
-    <!-- Teaser -->
-    <section id="teaser">
-        <div class="wrap">
-            <h2 class="h2 bangers">Mais qui sont ces deux ombres ?</h2>
-            <p class="lead">Elles ont un message pour vous… Réponse très bientôt&nbsp;!</p>
-            <div class="card video-card">
-                <video controls playsinline preload="metadata" poster="media/notez-la-date-affiche.jpg"
-                       aria-describedby="teaser-desc">
-                    <source src="media/notez-la-date.mp4" type="video/mp4">
-                    Votre navigateur ne lit pas cette vidéo :
-                    <a href="media/notez-la-date.mp4">téléchargez-la ici</a>.
-                </video>
-            </div>
-            <p class="sound" id="teaser-desc">
-                🔊 Avec le son, c'est mieux&nbsp;! Deux silhouettes mystère, un roulement de tambour…
-                et toujours pas de réponse. Mais la date, elle, n'est plus un secret.
-            </p>
-        </div>
-    </section>
 
     <!-- Infos pratiques -->
     <section id="infos">
@@ -1030,7 +1006,6 @@
     <section id="suivre">
         <div class="wrap">
             <h2 class="h2 bangers">Suivez l'aventure</h2>
-            <p class="lead">D'ici juin, nos deux ombres préparent des surprises (et des devinettes…).</p>
             <div class="follow">
                 <div class="card">
                     <h3 class="bangers">Pop'Cornala</h3>
